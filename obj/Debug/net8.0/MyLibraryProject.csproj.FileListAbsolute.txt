@@ -1,0 +1,14 @@
+/home/viktoria.angelova/MyLibraryProject/bin/Debug/net8.0/MyLibraryProject
+/home/viktoria.angelova/MyLibraryProject/bin/Debug/net8.0/MyLibraryProject.deps.json
+/home/viktoria.angelova/MyLibraryProject/bin/Debug/net8.0/MyLibraryProject.runtimeconfig.json
+/home/viktoria.angelova/MyLibraryProject/bin/Debug/net8.0/MyLibraryProject.dll
+/home/viktoria.angelova/MyLibraryProject/bin/Debug/net8.0/MyLibraryProject.pdb
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.AssemblyInfoInputs.cache
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.AssemblyInfo.cs
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.csproj.CoreCompileInputs.cache
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.dll
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/refint/MyLibraryProject.dll
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.pdb
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/MyLibraryProject.genruntimeconfig.cache
+/home/viktoria.angelova/MyLibraryProject/obj/Debug/net8.0/ref/MyLibraryProject.dll
